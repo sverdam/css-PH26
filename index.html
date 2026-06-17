@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Patrones Hermosos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Jua&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>CSS: Divs y estilos interactivos (ㅅ´ ˘ `)⭐</h1>
+    <p style="color: #454545;">Patrones Hermosos 2026</p>
+
+    <section>
+        <h2>Divs</h2>
+        <p>Un <span style="color: #b580e4;">div</span> es como una caja invisible para guardar y organizar cosas en tu página. Con CSS decides su tamaño, color y forma para transformarlo en lo que quieras. </p>
+        <div class="div1">
+            <span style="font-weight: bold;">¡Soy un div!</span> :D <br>
+            Mi css es:<br>
+            .divisor { <br>
+                width: 300px;<br>
+                height: 200px;<br>
+                background-color: #b580e4;<br>
+            }
+        </div>
+        <p>¡Ahora sabes hacer un div básico! pero... ¿cómo haces que se vea mejor?</p><br>
+
+        <div class="divisor"></div>
+
+        <div class="subtopic">
+            <h3>Margen</h3>
+            <p>El <span style="color: #b580e4; font-weight: bold;">margin</span> es como una fuerza invisible que empuja a otros elementos para alejarlos. Es el espacio que hay <b>fuera</b> de tu caja.</p>
+            
+            <div class="example">
+                <b>Sin margen</b>
+                <div class="container-no-gap">
+                    <div class="div1">Div 1</div>
+                    <div class="div1" style="background-color: #532d9a;">Div 2</div>
+                    <div class="div1">Div 3</div>
+                </div>
+            </div>
+
+            <div class="example">
+                <b>Con margen</b>
+                <div class="container-no-gap">
+                    <div class="div1" style="margin: 20px;">Div 1<br>margin: 20px</div>
+                    <div class="div1" style="margin: 20px; background-color: #532d9a;">Div 2<br>margin: 20px</div>
+                    <div class="div1" style="margin: 20px;">Div 3<br>margin: 20px</div>
+                </div>
+            </div>
+            <p>¿Notas la diferencia?</p><br>
+        </div>
+
+        <div class="divisor"></div>
+
+        <div class="subtopic">
+            <h3>Padding</h3>
+            <p>Ahora, el <span style="color: #b580e4; font-weight: bold;">padding</span> es el espacio que empuja a los elementos hacia <b>dentro</b> de la caja. Es como un límite que protege a las cosas que están dentro de tu divisor para que no choquen con las paredes.</p>
+            <div class="example">
+                <div class="container">
+                    <div class="div1" style="height: 100%;"><b>Sin padding</b><br>Texto increible y super informativo. Wow, ¡qué increible e informativo es este texto!</div>
+                    <div class="div1" style="padding: 20px; height: 100%;"><b>Con padding: 20px</b><br>Texto increible y super informativo. Wow, ¡qué increible e informativo es este texto!</div>
+                </div>
+            </div>
+            <p>Usar padding dentro de tus divs hace que el contenido se vea más ordenado y limpio.</p>
+        </div>
+
+        <div class="divisor"></div>
+
+        <div class="subtopic">
+            <h3>Flexbox</h3>
+            <p>Ya tenemos una caja para guardar nuestro contenido, pero ¿Cómo le digo a mi div que ponga los elementos en el centro? ¿O cómo acomodo mis elementos en una fila vs. en una columna?</p>
+            <p>La forma más sencilla de hacerlo es con la propiedad <span style="color: #b580e4; font-weight: bold;">display: flex</span></p>
+            <p>Al agregar esta propiedad, es como si desbloquearas habilidades especiales en un videojuego. Algunas de las nuevas habilidades que puedes usar dentro de tu caja son:</p>
+            <div class="example">
+                <p><b>flex-direction:</b> Tus elementos se pondrán en fila por defecto. Usa esta habilidad si quieres cambiarlos a modo columna.</p>
+                <p>En fila: default o <code>flex-direction: row;</code></p>
+
+                    <div class="row">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                    </div>
+
+                    
+                <p>En columna: <code>flex-direction: column;</code></p>
+                    <div class="col">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                    </div>
+            </div>
+
+            <div class="divisor"></div>
+
+            <div class="example">
+                <p><b>justify-content:</b> Acomoda tus elementos en el eje <b>principal</b>.</p>
+
+                <p>En filas:</p>  
+                <p>Al inicio: <code>justify-content: flex-start;</code></p>
+                <div class="row" style="justify-content: flex-start; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+                
+                <p>Centrado: <code>justify-content: center;</code></p>
+                <div class="row" style="justify-content: center; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+
+                <p>Al final: <code>justify-content: flex-end;</code></p>
+                <div class="row" style="justify-content: flex-end; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+
+                <p>Espaciado: <code>justify-content: space-between;</code></p>
+                <div class="row" style="justify-content: space-between; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+
+                <br>
+                <p>En columnas:</p>  
+                <div class="row" style="justify-content: space-around;">
+                    
+                    <div class="example">
+                        <p>Al inicio:</p>
+                        <code>justify-content: flex-start;</code>
+                        <div class="col" style="height: 400px; border: 1px dashed #454545; justify-content: flex-start; align-items: center;">
+                            <div class="dummy-element">
+                                <img src="resources/element (1).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element (2).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element.png" style="width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="example">
+                        <p>Centrado:</p>
+                        <code>justify-content: center;</code>
+                        <div class="col" style="height: 400px; border: 1px dashed #454545; justify-content: center; align-items: center;">
+                            <div class="dummy-element">
+                                <img src="resources/element (1).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element (2).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element.png" style="width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="example">
+                        <p>Al final:</p>
+                        <code>justify-content: flex-end;</code>
+                        <div class="col" style="height: 400px; border: 1px dashed #454545; justify-content: flex-end; align-items: center;">
+                            <div class="dummy-element">
+                                <img src="resources/element (1).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element (2).png" style="width: 100%;">
+                            </div>
+                            <div class="dummy-element">
+                                <img src="resources/element.png" style="width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="divisor"></div>
+
+            <div class="example">
+                <p><b>align-items:</b> Acomoda tus elementos en el eje <b>secundario</b>.</p>
+                <p>Ya acomodé mi fila para que esté centrada horizontalmente (justify-content), pero también quiero centrarla verticalmente (align-items).</p><br>
+                <p>Sin <code>align-items</code></p>
+                <div class="row" style="height: 200px; justify-content: center; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+                <br>
+                <p>Con <code>align-items: center;</code></p>
+                <div class="row" style="height: 200px; justify-content: center; align-items:center; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+                
+            </div>
+
+            <div class="divisor"></div>
+
+            <div class="example">
+                <p><b>gap:</b> Les da a todos tus elementos una separación para que no se amontonen, sin tener que usar márgenes individuales.</p>
+                <p><code>gap: 10px;</code></p>
+                <div class="row" style="justify-content: center; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div><br>
+                <p><code>gap: 100px;</code></p>
+                <div class="row" style="gap: 100px; justify-content: center; border: 1px dashed #454545;">
+                        <div class="dummy-element">
+                            <img src="resources/element (1).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element (2).png" style="width: 100%;">
+                        </div>
+                        <div class="dummy-element">
+                            <img src="resources/element.png" style="width: 100%;">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divisor-grande"></div>
+
+    <section>
+        <h2>Botones animados</h2>
+        <h3>:hover</h3>
+        <p>El estilo se aplica cuando el <span style="color: #b580e4;">cursor</span> está sobre el <span style="color: #b580e4;">elemento</span>.</p>
+        <br>
+        <div class="container">
+            <button class="btn1">Hover Me</button>
+            <button class="btn2">Hover Me</button>
+            <button class="btn3">Hover Me</button>
+            <button class="btn4">Hover Me</button>
+        </div> 
+
+        <br> 
+        
+        <h3>:active</h3>
+        <p>El estilo se aplica cuando el elemento está <span style="color: #b580e4;">activo</span>, por ejemplo, cuando haces click en el botón.</p>
+        <br>
+        <div class="container">
+            <button class="btn5">Click Me</button>
+            <button class="btn6">Click Me</button>
+            <button class="btn7">Click Me</button>
+            <button class="btn8">Click Me</button>
+        </div>   
+    </section>
+
+    <div class="divisor-grande"></div>
+
+    <section>
+        <h2>Tarjetas flexibles</h2>
+        <p>¿Qué <span style="color: #b580e4;">pseudo-clase</span> crees que se está usando aqui?</p>
+        <br>
+        <div class="container">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>  
+    </section>
+
+    <div class="divisor-grande"></div>
+
+    <section>
+        <h2>Transiciones</h2>
+        <p>Todo se ve suave ¿no? Es gracias a las <span style="color: #b580e4;">transiciones</span>!</p>
+        <br>
+        <div class="container">
+            <div class="scale transition">Con transicion</div>
+            <div class="scale">Sin transicion</div>
+            
+        </div>  
+    </section>
+      
+</body>
+</html>
